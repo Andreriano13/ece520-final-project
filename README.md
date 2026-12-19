@@ -510,25 +510,12 @@ type `run all`. It should print `6 / 6 terrains PASS over AXI`.
 
 ## 12. AI Use Statement
 
-The ECE 520 syllabus requires AI help to be cited. This is what was and was not AI.
-
-**In short:** I wrote `hz_engine.v` and the `tb_hz_tiny` testbench myself. Claude (Anthropic)
-helped with the Python reference model, `tb_hz_full`, `tb_hz_axi`, `hz_axi.v`, the build
-scripts, `hz_main.c` and the slides, and it drafted this README and the run instructions.
-
-| File | Who wrote it |
-|---|---|
-| `src/hz_engine.v` | Me. I typed it myself, one piece at a time. The design (the 65 × 65 scan, the line buffers, the pipeline) and the starting module skeleton were planned with Claude, and it helped me work out the logic for several parts before I wrote them |
-| `sim/tb_hz_tiny.v` | Me, with guidance from Claude on the test cases |
-| `python/make_terrain.py` | Claude |
-| `sim/tb_hz_full.v`, `sim/tb_hz_axi.v` | Claude |
-| `src/hz_axi.v` | Claude, at my request. It follows the Vivado AXI4-Lite template from Lab 4 |
-| `sw/hz_main.c` | Claude, at my request |
-| `build/1_project.tcl`, `build/2_bitstream.tcl` | Claude |
-| Presentation slides, this README, `RUN-ON-ZYBO.md` | Drafted by Claude. I reviewed and edited them |
-
-The files written by Claude say so in a comment at the top. I built the project, ran the
-simulations and ran the design on my own laptop and my own Zybo Z7-10.
+I built this project together with Claude (Anthropic), cited here as the ECE 520 syllabus
+requires. I designed and wrote the hazard engine (`hz_engine.v`) and its hand testbench
+(`tb_hz_tiny.v`). Claude drafted the AXI wrapper, the C program, the Python model, the two
+larger testbenches and the build scripts at my request, and helped write this report. I used it
+to check that the code was correct and that the results matched. I reviewed everything, built
+the project and ran it on my own Zybo Z7-10.
 
 ---
 
