@@ -19,8 +19,7 @@ create_project $proj $root/vivado -part xc7z010clg400-1 -force
 set_property board_part $board [current_project]
 set_property target_language Verilog [current_project]
 add_files -norecurse [list $root/src/hz_engine.v $root/src/hz_axi.v]
-add_files -fileset sim_1 -norecurse [list $root/sim/tb_hz_full.v $root/sim/tb_hz_axi.v]
-if {[file exists $root/sim/tb_hz_tiny.v]} { add_files -fileset sim_1 -norecurse $root/sim/tb_hz_tiny.v }
+add_files -fileset sim_1 -norecurse [list $root/sim/tb_hz_tiny.v $root/sim/tb_hz_full.v $root/sim/tb_hz_axi.v]
 add_files -fileset sim_1 -norecurse [list $root/sim/grids_64.hex $root/sim/golden_64.hex]
 set_property top tb_hz_axi [get_filesets sim_1]
 update_compile_order -fileset sources_1
