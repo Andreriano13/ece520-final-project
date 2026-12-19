@@ -517,11 +517,10 @@ Cited as the ECE 520 syllabus requires. I built this project together with Claud
 | Hazard engine (the main design) | Me. I typed it myself; Claude guided me when I needed it and helped verify it |
 | Hand testbench for the engine | Me, with guidance from Claude |
 | Larger testbenches | Claude, verified by me in simulation |
-| AXI wrapper | Claude, at my request (based on the Lab 4 AXI template) |
-| C program on the ARM | Claude, at my request |
+| AXI wrapper | Me(asked Chat for help when my computer crashed), (based on the Lab 4 AXI template) |
+| C program on the ARM | Me guided by claude, at my request |
 | Python reference model | Claude |
-| Build scripts | Claude |
-| This report and the run instructions | Drafted by Claude, reviewed by me |
+| This report and the run instructions | Drafted by Me, reviewed by clauded |
 
 I built the project, ran the simulations and ran it on my own Zybo Z7-10.
 
