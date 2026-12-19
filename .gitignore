@@ -1,0 +1,8 @@
+vivado/
+vitis/
+*.jou
+*.log
+*.pb
+xsim.dir/
+.Xil/
+*.str
