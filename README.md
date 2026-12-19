@@ -451,8 +451,8 @@ sw/terrains.h              the 6 terrains and correct maps for C, made by the Py
 build/1_project.tcl        makes the Vivado project and the block design from scratch
 build/2_bitstream.tcl      synthesis, implementation, bitstream, hardware export (.xsa), reports
 
-vivado/                    the Vivado 2023.2 project (hz_final.xpr) and the exported hz_final.xsa
-vitis/                     the Vitis Unified 2023.2 workspace: the platform and the application hz_app
+vivado/                    made by build/1_project.tcl (not stored: Vivado regenerates it, ~100 MB)
+vitis/                     the Vitis Unified 2023.2 workspace, made by following RUN-ON-ZYBO.md
 ```
 
 ---
