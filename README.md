@@ -510,12 +510,20 @@ type `run all`. It should print `6 / 6 terrains PASS over AXI`.
 
 ## 12. AI Use Statement
 
-I built this project together with Claude (Anthropic), cited here as the ECE 520 syllabus
-requires. I designed and wrote the hazard engine (`hz_engine.v`) and its hand testbench
-(`tb_hz_tiny.v`). Claude drafted the AXI wrapper, the C program, the Python model, the two
-larger testbenches and the build scripts at my request, and helped write this report. I used it
-to check that the code was correct and that the results matched. I reviewed everything, built
-the project and ran it on my own Zybo Z7-10.
+Cited as the ECE 520 syllabus requires. I built this project together with Claude (Anthropic).
+
+| Part | Who did it |
+|---|---|
+| Hazard engine (the main design) | Me. I typed it myself; Claude guided me when I needed it and helped verify it |
+| Hand testbench for the engine | Me, with guidance from Claude |
+| Larger testbenches | Claude, verified by me in simulation |
+| AXI wrapper | Claude, at my request (based on the Lab 4 AXI template) |
+| C program on the ARM | Claude, at my request |
+| Python reference model | Claude |
+| Build scripts | Claude |
+| This report and the run instructions | Drafted by Claude, reviewed by me |
+
+I built the project, ran the simulations and ran it on my own Zybo Z7-10.
 
 ---
 
